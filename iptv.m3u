@@ -186,6 +186,7 @@ https://183.giatvcdn.com/giatv/giatv-worldtvgt/worldtvgt/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Guatemala",FOX Central Guatemala
 http://186.33.57.100:8000/play/a2on/index.m3u8
 
-#EXTINF:-1 tvg-name="Canal Privado" group-title="En Vivo",Canal Privado HD
-https://complimentary-reynolds-compared-font.trycloudflare.com/live/partido/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWviJwx7udHZng7msvHBNCWe7JuSmOs-3VHpwuMdOQIg&s" group-title="Guatemala", Nexo Sports Gt
+https://eos-howto-trackback-passion.trycloudflare.com/live/partido/index.m3u8
+
 
